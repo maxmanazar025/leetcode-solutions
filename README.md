@@ -2,7 +2,7 @@
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white) ![Problems](https://img.shields.io/badge/Problems-4-f59e0b) ![Focus](https://img.shields.io/badge/Focus-OOP%20Design%20%2B%20DSA-8b5cf6) ![Tests](https://img.shields.io/badge/Self--checks-passing-22c55e)
 
-Backend muhandislikda eng ko'p uchraydigan **"design" masalalari** bo'yicha tartiblangan yechimlar bazasi: kesh siyosatlari, hash jadvallar va holatni boshqaruvchi klasslar. Har bir yechim intervyu darajasida tushuntirilgan.
+Backend muhandislikda eng ko'p uchraydigan **"design" masalalari** bo'yicha tartiblangan yechimlar. Har bir yechim intervyu darajasida tushuntirilgan.
 
 > Muallif: **Maxmanazar Sultonov** — Backend Developer · [Portfolio](https://maxmanazar025.github.io) · [GitHub](https://github.com/maxmanazar025)
 
