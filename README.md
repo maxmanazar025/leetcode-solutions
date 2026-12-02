@@ -1,6 +1,6 @@
 # LeetCode Solutions: OOP Design & DSA
 
-![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white) ![Problems](https://img.shields.io/badge/Problems-4-f59e0b) ![Focus](https://img.shields.io/badge/Focus-OOP%20Design%20%2B%20DSA-8b5cf6) ![Tests](https://img.shields.io/badge/Self--checks-passing-22c55e)
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white) ![Problems](https://img.shields.io/badge/Problems-5-f59e0b) ![Focus](https://img.shields.io/badge/Focus-OOP%20Design%20%2B%20DSA-8b5cf6) ![Tests](https://img.shields.io/badge/Self--checks-passing-22c55e)
 
 Backend muhandislikda eng ko'p uchraydigan **"design" masalalari** bo'yicha tartiblangan yechimlar. Har bir yechim intervyu darajasida tushuntirilgan.
 
@@ -14,6 +14,7 @@ Backend muhandislikda eng ko'p uchraydigan **"design" masalalari** bo'yicha tart
 | 02 | [705. Design HashSet](https://leetcode.com/problems/design-hashset/) | 🟢 Easy | Hash table, separate chaining, load factor va rehash | O(1) avg | O(n + m) | [`02_0705_design_hashset`](02_0705_design_hashset/) |
 | 03 | [146. LRU Cache](https://leetcode.com/problems/lru-cache/) | 🟡 Medium | Composition: hash map + doubly linked list, sentinel tugunlar | O(1) | O(capacity) | [`03_0146_lru_cache`](03_0146_lru_cache/) |
 | 04 | [460. LFU Cache](https://leetcode.com/problems/lfu-cache/) | 🔴 Hard | Frequency buckets + LRU tie-break, `min_freq` invarianti | O(1) | O(capacity) | [`04_0460_lfu_cache`](04_0460_lfu_cache/) |
+| 05 | [232. Implement Queue using Stacks](https://leetcode.com/problems/implement-queue-using-stacks/) | 🟢 Easy | Ikki stack bilan navbat, lazy ko'chirish, amortizatsiyalangan tahlil | O(1) amortized | O(n) | [`05_0232_implement_queue_using_stacks`](05_0232_implement_queue_using_stacks/) |
 
 *n — saqlangan elementlar soni, m — bucketlar soni.*
 
