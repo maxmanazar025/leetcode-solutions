@@ -1,6 +1,6 @@
 # LeetCode Solutions: OOP Design & DSA
 
-![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white) ![Problems](https://img.shields.io/badge/Problems-5-f59e0b) ![Focus](https://img.shields.io/badge/Focus-OOP%20Design%20%2B%20DSA-8b5cf6) ![Tests](https://img.shields.io/badge/Self--checks-passing-22c55e)
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white) ![Problems](https://img.shields.io/badge/Problems-6-f59e0b) ![Focus](https://img.shields.io/badge/Focus-OOP%20Design%20%2B%20DSA-8b5cf6) ![Tests](https://img.shields.io/badge/Self--checks-passing-22c55e)
 
 Backend muhandislikda eng ko'p uchraydigan **"design" masalalari** bo'yicha tartiblangan yechimlar. Har bir yechim intervyu darajasida tushuntirilgan.
 
@@ -15,6 +15,7 @@ Backend muhandislikda eng ko'p uchraydigan **"design" masalalari** bo'yicha tart
 | 03 | [146. LRU Cache](https://leetcode.com/problems/lru-cache/) | 🟡 Medium | Composition: hash map + doubly linked list, sentinel tugunlar | O(1) | O(capacity) | [`03_0146_lru_cache`](03_0146_lru_cache/) |
 | 04 | [460. LFU Cache](https://leetcode.com/problems/lfu-cache/) | 🔴 Hard | Frequency buckets + LRU tie-break, `min_freq` invarianti | O(1) | O(capacity) | [`04_0460_lfu_cache`](04_0460_lfu_cache/) |
 | 05 | [232. Implement Queue using Stacks](https://leetcode.com/problems/implement-queue-using-stacks/) | 🟢 Easy | Ikki stack bilan navbat, lazy ko'chirish, amortizatsiyalangan tahlil | O(1) amortized | O(n) | [`05_0232_implement_queue_using_stacks`](05_0232_implement_queue_using_stacks/) |
+| 06 | [706. Design HashMap](https://leetcode.com/problems/design-hashmap/) | 🟢 Easy | Hash table, separate chaining, tub son bucket soni | O(1) avg | O(n + m) | [`06_0706_design_hashmap`](06_0706_design_hashmap/) |
 
 *n — saqlangan elementlar soni, m — bucketlar soni.*
 
