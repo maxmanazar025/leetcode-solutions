@@ -1,6 +1,6 @@
 # LeetCode Solutions: OOP Design & DSA
 
-![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white) ![Problems](https://img.shields.io/badge/Problems-6-f59e0b) ![Focus](https://img.shields.io/badge/Focus-OOP%20Design%20%2B%20DSA-8b5cf6) ![Tests](https://img.shields.io/badge/Self--checks-passing-22c55e)
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white) ![Problems](https://img.shields.io/badge/Problems-8-f59e0b) ![Focus](https://img.shields.io/badge/Focus-OOP%20Design%20%2B%20DSA-8b5cf6) ![Tests](https://img.shields.io/badge/Self--checks-passing-22c55e)
 
 Backend muhandislikda eng ko'p uchraydigan **"design" masalalari** bo'yicha tartiblangan yechimlar. Har bir yechim intervyu darajasida tushuntirilgan.
 
@@ -16,6 +16,8 @@ Backend muhandislikda eng ko'p uchraydigan **"design" masalalari** bo'yicha tart
 | 04 | [460. LFU Cache](https://leetcode.com/problems/lfu-cache/) | 🔴 Hard | Frequency buckets + LRU tie-break, `min_freq` invarianti | O(1) | O(capacity) | [`04_0460_lfu_cache`](04_0460_lfu_cache/) |
 | 05 | [232. Implement Queue using Stacks](https://leetcode.com/problems/implement-queue-using-stacks/) | 🟢 Easy | Ikki stack bilan navbat, lazy ko'chirish, amortizatsiyalangan tahlil | O(1) amortized | O(n) | [`05_0232_implement_queue_using_stacks`](05_0232_implement_queue_using_stacks/) |
 | 06 | [706. Design HashMap](https://leetcode.com/problems/design-hashmap/) | 🟢 Easy | Hash table, separate chaining, tub son bucket soni | O(1) avg | O(n + m) | [`06_0706_design_hashmap`](06_0706_design_hashmap/) |
+| 07 | [295. Find Median from Data Stream](https://leetcode.com/problems/find-median-from-data-stream/) | 🔴 Hard | Ikki heap, balans invariantlari | O(log n) add, O(1) median | O(n) | [`07_0295_find_median_from_data_stream`](07_0295_find_median_from_data_stream/) |
+| 08 | [895. Maximum Frequency Stack](https://leetcode.com/problems/maximum-frequency-stack/) | 🔴 Hard | Har chastotaga alohida stack, `max_freq` invarianti | O(1) | O(n) | [`08_0895_maximum_frequency_stack`](08_0895_maximum_frequency_stack/) |
 
 *n — saqlangan elementlar soni, m — bucketlar soni.*
 
