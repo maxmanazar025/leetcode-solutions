@@ -1,6 +1,6 @@
 # LeetCode Solutions: OOP Design & DSA
 
-![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white) ![Problems](https://img.shields.io/badge/Problems-8-f59e0b) ![Focus](https://img.shields.io/badge/Focus-OOP%20Design%20%2B%20DSA-8b5cf6) ![Tests](https://img.shields.io/badge/Self--checks-passing-22c55e)
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white) ![Problems](https://img.shields.io/badge/Problems-9-f59e0b) ![Focus](https://img.shields.io/badge/Focus-OOP%20Design%20%2B%20DSA-8b5cf6) ![Tests](https://img.shields.io/badge/Self--checks-passing-22c55e)
 
 Backend muhandislikda eng ko'p uchraydigan **"design" masalalari** bo'yicha tartiblangan yechimlar. Har bir yechim intervyu darajasida tushuntirilgan.
 
@@ -18,6 +18,7 @@ Backend muhandislikda eng ko'p uchraydigan **"design" masalalari** bo'yicha tart
 | 06 | [706. Design HashMap](https://leetcode.com/problems/design-hashmap/) | 🟢 Easy | Hash table, separate chaining, tub son bucket soni | O(1) avg | O(n + m) | [`06_0706_design_hashmap`](06_0706_design_hashmap/) |
 | 07 | [295. Find Median from Data Stream](https://leetcode.com/problems/find-median-from-data-stream/) | 🔴 Hard | Ikki heap, balans invariantlari | O(log n) add, O(1) median | O(n) | [`07_0295_find_median_from_data_stream`](07_0295_find_median_from_data_stream/) |
 | 08 | [895. Maximum Frequency Stack](https://leetcode.com/problems/maximum-frequency-stack/) | 🔴 Hard | Har chastotaga alohida stack, `max_freq` invarianti | O(1) | O(n) | [`08_0895_maximum_frequency_stack`](08_0895_maximum_frequency_stack/) |
+| 09 | [284. Peeking Iterator](https://leetcode.com/problems/peeking-iterator/) | 🟡 Medium | Abstraction: `ABC` interfeys, Decorator, bir elementli bufer | O(1) | O(1) | [`09_0284_peeking_iterator`](09_0284_peeking_iterator/) |
 
 *n — saqlangan elementlar soni, m — bucketlar soni.*
 
