@@ -1,6 +1,6 @@
 # LeetCode Solutions: OOP Design & DSA
 
-![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white) ![Problems](https://img.shields.io/badge/Problems-9-f59e0b) ![Focus](https://img.shields.io/badge/Focus-OOP%20Design%20%2B%20DSA-8b5cf6) ![Tests](https://img.shields.io/badge/Self--checks-passing-22c55e)
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white) ![Problems](https://img.shields.io/badge/Problems-11-f59e0b) ![Focus](https://img.shields.io/badge/Focus-OOP%20Design%20%2B%20DSA-8b5cf6) ![Tests](https://img.shields.io/badge/Self--checks-passing-22c55e)
 
 Backend muhandislikda eng ko'p uchraydigan **"design" masalalari** bo'yicha tartiblangan yechimlar. Har bir yechim intervyu darajasida tushuntirilgan.
 
@@ -19,6 +19,8 @@ Backend muhandislikda eng ko'p uchraydigan **"design" masalalari** bo'yicha tart
 | 07 | [295. Find Median from Data Stream](https://leetcode.com/problems/find-median-from-data-stream/) | 🔴 Hard | Ikki heap, balans invariantlari | O(log n) add, O(1) median | O(n) | [`07_0295_find_median_from_data_stream`](07_0295_find_median_from_data_stream/) |
 | 08 | [895. Maximum Frequency Stack](https://leetcode.com/problems/maximum-frequency-stack/) | 🔴 Hard | Har chastotaga alohida stack, `max_freq` invarianti | O(1) | O(n) | [`08_0895_maximum_frequency_stack`](08_0895_maximum_frequency_stack/) |
 | 09 | [284. Peeking Iterator](https://leetcode.com/problems/peeking-iterator/) | 🟡 Medium | Abstraction: `ABC` interfeys, Decorator, bir elementli bufer | O(1) | O(1) | [`09_0284_peeking_iterator`](09_0284_peeking_iterator/) |
+| 10 | [225. Implement Stack using Queues](https://leetcode.com/problems/implement-stack-using-queues/) | 🟢 Easy | Bitta queue, push paytida aylantirish | O(n) push, O(1) pop | O(n) | [`10_0225_implement_stack_using_queues`](10_0225_implement_stack_using_queues/) |
+| 11 | [155. Min Stack](https://leetcode.com/problems/min-stack/) | 🟡 Medium | Har elementga joriy minimumni biriktirish, invariant | O(1) | O(n) | [`11_0155_min_stack`](11_0155_min_stack/) |
 
 *n — saqlangan elementlar soni, m — bucketlar soni.*
 
@@ -75,7 +77,6 @@ for f in */solution.py; do python "$f"; done
 ## 🗺️ Keyingi qadamlar
 
 Rejadagi mavzular:
-- Min Stack (155)
 - Implement Trie (208)
 - Design Twitter (355)
 - Time Based Key-Value Store (981)
