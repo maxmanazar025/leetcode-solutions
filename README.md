@@ -1,6 +1,6 @@
 # LeetCode Solutions: OOP Design & DSA
 
-![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white) ![Problems](https://img.shields.io/badge/Problems-13-f59e0b) ![Focus](https://img.shields.io/badge/Focus-OOP%20Design%20%2B%20DSA-8b5cf6) ![Tests](https://img.shields.io/badge/Self--checks-passing-22c55e)
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white) ![Problems](https://img.shields.io/badge/Problems-15-f59e0b) ![Focus](https://img.shields.io/badge/Focus-OOP%20Design%20%2B%20DSA-8b5cf6) ![Tests](https://img.shields.io/badge/Self--checks-passing-22c55e)
 
 Backend muhandislikda eng ko'p uchraydigan **"design" masalalari** bo'yicha tartiblangan yechimlar. Har bir yechim intervyu darajasida tushuntirilgan.
 
@@ -23,6 +23,8 @@ Backend muhandislikda eng ko'p uchraydigan **"design" masalalari** bo'yicha tart
 | 11 | [155. Min Stack](https://leetcode.com/problems/min-stack/) | 🟡 Medium | Har elementga joriy minimumni biriktirish, invariant | O(1) | O(n) | [`11_0155_min_stack`](11_0155_min_stack/) |
 | 12 | [933. Number of Recent Calls](https://leetcode.com/problems/number-of-recent-calls/) | 🟢 Easy | Queue bilan sliding window, amortizatsiyalangan tahlil | O(1) amortized | O(W), W ≤ 3001 | [`12_0933_number_of_recent_calls`](12_0933_number_of_recent_calls/) |
 | 13 | [703. Kth Largest Element in a Stream](https://leetcode.com/problems/kth-largest-element-in-a-stream/) | 🟢 Easy | k o'lchamli min-heap, Top-k invarianti | O(log k) add | O(k) | [`13_0703_kth_largest_element_in_a_stream`](13_0703_kth_largest_element_in_a_stream/) |
+| 14 | [208. Implement Trie (Prefix Tree)](https://leetcode.com/problems/implement-trie-prefix-tree/) | 🟡 Medium | Composition: `_TrieNode` daraxti, `is_end` bayrog'i, umumiy `_find` | O(L) | O(jami belgilar) | [`14_0208_implement_trie`](14_0208_implement_trie/) |
+| 15 | [981. Time Based Key-Value Store](https://leetcode.com/problems/time-based-key-value-store/) | 🟡 Medium | Hash map + binary search (`bisect_right`), versiyalangan qiymatlar | O(1) set, O(log n) get | O(set chaqiruvlari) | [`15_0981_time_based_key_value_store`](15_0981_time_based_key_value_store/) |
 
 *n — saqlangan elementlar soni, m — bucketlar soni.*
 
@@ -79,6 +81,4 @@ for f in */solution.py; do python "$f"; done
 ## 🗺️ Keyingi qadamlar
 
 Rejadagi mavzular:
-- Implement Trie (208)
 - Design Twitter (355)
-- Time Based Key-Value Store (981)
