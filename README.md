@@ -1,6 +1,6 @@
 # LeetCode Solutions: OOP Design & DSA
 
-![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white) ![Problems](https://img.shields.io/badge/Problems-11-f59e0b) ![Focus](https://img.shields.io/badge/Focus-OOP%20Design%20%2B%20DSA-8b5cf6) ![Tests](https://img.shields.io/badge/Self--checks-passing-22c55e)
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white) ![Problems](https://img.shields.io/badge/Problems-13-f59e0b) ![Focus](https://img.shields.io/badge/Focus-OOP%20Design%20%2B%20DSA-8b5cf6) ![Tests](https://img.shields.io/badge/Self--checks-passing-22c55e)
 
 Backend muhandislikda eng ko'p uchraydigan **"design" masalalari** bo'yicha tartiblangan yechimlar. Har bir yechim intervyu darajasida tushuntirilgan.
 
@@ -21,6 +21,8 @@ Backend muhandislikda eng ko'p uchraydigan **"design" masalalari** bo'yicha tart
 | 09 | [284. Peeking Iterator](https://leetcode.com/problems/peeking-iterator/) | 🟡 Medium | Abstraction: `ABC` interfeys, Decorator, bir elementli bufer | O(1) | O(1) | [`09_0284_peeking_iterator`](09_0284_peeking_iterator/) |
 | 10 | [225. Implement Stack using Queues](https://leetcode.com/problems/implement-stack-using-queues/) | 🟢 Easy | Bitta queue, push paytida aylantirish | O(n) push, O(1) pop | O(n) | [`10_0225_implement_stack_using_queues`](10_0225_implement_stack_using_queues/) |
 | 11 | [155. Min Stack](https://leetcode.com/problems/min-stack/) | 🟡 Medium | Har elementga joriy minimumni biriktirish, invariant | O(1) | O(n) | [`11_0155_min_stack`](11_0155_min_stack/) |
+| 12 | [933. Number of Recent Calls](https://leetcode.com/problems/number-of-recent-calls/) | 🟢 Easy | Queue bilan sliding window, amortizatsiyalangan tahlil | O(1) amortized | O(W), W ≤ 3001 | [`12_0933_number_of_recent_calls`](12_0933_number_of_recent_calls/) |
+| 13 | [703. Kth Largest Element in a Stream](https://leetcode.com/problems/kth-largest-element-in-a-stream/) | 🟢 Easy | k o'lchamli min-heap, Top-k invarianti | O(log k) add | O(k) | [`13_0703_kth_largest_element_in_a_stream`](13_0703_kth_largest_element_in_a_stream/) |
 
 *n — saqlangan elementlar soni, m — bucketlar soni.*
 
